@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "music-metadata": "^11.0.0",
-    "node-edge-tts": "^1.2.10"
+    "node-edge-tts": "^1.2.12"
   }
 }
