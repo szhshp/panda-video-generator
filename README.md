@@ -194,7 +194,10 @@
 - [CLI 使用指南](./docs/cli-usage-guide.md)
 - [分步操作详细说明](./docs/step-by-step.md)
 - [完整工作流示例](./docs/full-workflow.md)
+- [品牌 Logo 与标题指南](./docs/logo-and-branding.md)
 - [文档索引](./docs/README.md)
+
+> **品牌提示：** 从传播学角度看，片头 3 秒内的 logo 与标题共同承担「注意力锚点 + 来源可信度 + 品牌记忆」三重作用，直接删掉会让画面失去归属感与辨识度。建议保留原有结构，把 logo 与品牌名换成你自己的——具体位置与改法见 [品牌 Logo 与标题指南](./docs/logo-and-branding.md)。
 
 ---
 
